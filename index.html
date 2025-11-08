@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAPLE & CO. CANADA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 2px solid #000;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      font-weight: bold;
+      color: #c00;
+      border: 2px solid #c00;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    .badge.left {
+      left: 10px;
+    }
+
+    .badge.right {
+      right: 10px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #fff;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      margin: 5px 10px;
+      padding: 8px 15px;
+      text-decoration: none;
+      color: #000;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #c00;
+      color: #fff;
+      border-color: #c00;
+    }
+
+    .section {
+      padding: 30px 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #000;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .box {
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      padding: 20px;
+      width: 300px;
+      background-color: #f9f9f9;
+    }
+
+    .box h3 {
+      margin-top: 0;
+      background-color: #dbe6f4;
+      padding: 10px;
+      border-radius: 3px;
+      font-size: 1rem;
+    }
+
+    .box ul {
+      padding-left: 20px;
+      list-style: disc;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #000;
+      color: #fff;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .box {
+        width: 90%;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="badge left" >100% ORIGINAL</span>
+    <h1>MAPLE & CO. CANADA</h1>
+    <span class="badge right">TRUSTED SELLER</span>
+  </header>
+
+  <nav>
+    <a href="#apparels">Apparels</a>
+    <a href="#footwear">Footwear</a>
+    <a href="#fragrance">Fragrance</a>
+    <a href="#bath">Bath & Beauty</a>
+  </nav>
+
+
+
+ <div class="info-grid">
+      <div class="box">
+        <h3>Regular Collection</h3>
+        <ul>
+          <li>Regular items in-store</li>
+          <li>Mostly available</li>
+          <li>Sizes available</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Clearance Items</h3>
+        <ul>
+          <li>Last chance items</li>
+          <li>Limited availability</li>
+          <li>Broken sizes</li>
+          <li>Confirmation within 24 hours</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Concierge Shopping</h3>
+        <ul>
+          <li>I'll shop for you</li>
+          <li>Canadian products only</li>
+          <li>Photo required</li>
+          <li>Specify brand, size, color, qty</li>
+        </ul>
+      </div>
+    </div>
+  <section id="apparels" class="section">
+    <h2>Apparels</h2>
+	<ul>
+      <li>Kids/Youth</li>
+      <li>Women's</li>
+      <li>Men's</li>
+      <li>All</li>
+    </ul>
+   
+  </section>
+
+  <section id="footwear" class="section">
+    <h2>Footwear</h2>
+    <ul>
+      <li>Kids/Youth</li>
+      <li>Women's</li>
+      <li>Men's</li>
+      <li>All</li>
+    </ul>
+  </section>
+
+  <section id="fragrance" class="section">
+    <h2>Fragrance</h2>
+    <ul>
+      <li>Women's</li>
+      <li>Men's</li>
+      <li>Home scents</li>
+      <li>All</li>
+    </ul>
+  </section>
+
+  <section id="bath" class="section">
+    <h2>Bath & Beauty</h2>
+    <ul>
+      <li>Women's</li>
+      <li>Men's</li>
+      <li>All</li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 MAPLE & CO. CANADA | 100% Original Products | Trusted Seller
+  </footer>
+
+</body>
+</html>
